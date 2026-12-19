@@ -1,0 +1,4 @@
+{
+  "summary":  "Updated security summary and verification walkthrough reflecting CSP headers, sign-up password strength rules, Firebase TOTP MFA for staff accounts, and Bearer ID tokens on M-Pesa requests.",
+  "updatedAt":  "2026-12-11T16:11:59.707545463Z"
+}
